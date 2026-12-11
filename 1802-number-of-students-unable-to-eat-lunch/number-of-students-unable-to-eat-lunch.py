@@ -13,4 +13,4 @@ class Solution:
                 student=q.popleft()
                 q.append(student)
                 failattempts+=1
-        return failattempts
+        return len(q)
