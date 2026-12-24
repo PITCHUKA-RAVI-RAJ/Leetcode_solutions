@@ -6,7 +6,7 @@
 class Solution:
     def deleteDuplicates(self, head: ListNode | None) -> ListNode | None:
         temp=head
-        while temp and temp.next is not None:
+        while temp is not None and temp.next is not None:
             if temp.val==temp.next.val:
                 temp.next=temp.next.next
             else:
