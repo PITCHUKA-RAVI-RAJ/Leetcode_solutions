@@ -7,7 +7,6 @@ class Solution:
     def reverseList(self, head: ListNode | None) -> ListNode | None:
         curr=head
         prev=None
-        next=None
         while curr:
             next=curr.next
             curr.next=prev
